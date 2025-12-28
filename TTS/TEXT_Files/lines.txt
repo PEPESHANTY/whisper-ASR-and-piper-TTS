@@ -1,0 +1,3 @@
+[vi] Xin chào, đây là bài kiểm tra giọng nói tiếng Việt bằng Piper.
+[en] Hello from Piper!
+Hôm nay trời mát mẻ; chúng ta thử đọc: một, bốn, chín, mười hai, và các chữ ă, â, ê, ô, ơ, ư, đ.

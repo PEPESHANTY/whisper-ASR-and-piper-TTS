@@ -1,0 +1,6 @@
+Project Overview.
+Welcome to the TPU Accelerated Whisper AI Model Integration Documentation. This guide will walk you through the process of creating a Whisper AI model.
+through the process of using the Whisper AI model supercharged with TPUs to convert audio data into text at in-
+FISPR is a powerful model developed by OpenAI for automatic speech recognition and transcription.
+The purpose of this project is to harness the immense computational power of TPUs alongside the Visper AI model
+fast audio to text conversion. This acceleration allows the model to generate text from videos up to 70 times faster than the original.
